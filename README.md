@@ -53,8 +53,8 @@ pip install PyQt6 numpy
 
 1. Clone the repository to your local machine:
    ```bash
-   git clone https://github.com/yourusername/your-repo-name.git
-   cd your-repo-name
+   git clone https://github.com/Med-Atir/SOR_Calculator.git
+   cd SOR_Calculator
    ```
 2. Launch the application:
    ```bash
